@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Study Timer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/timer.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<h1>Student Study Planner</h1>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="planner.html">Planner</a>
+
+<a href="progress.html">Progress</a>
+
+<a href="timer.html" class="active">Timer</a>
+
+</nav>
+
+</header>
+
+<div class="overlay">
+
+<div class="timer-container">
+
+<h1>Study Timer</h1>
+
+<p class="subtitle">
+Focus on your goals. You've got this! 💜
+</p>
+
+<div class="timer-circle">
+
+<span id="timer">
+25:00
+</span>
+
+</div>
+
+<div class="buttons">
+
+<button id="startBtn">
+Start
+</button>
+
+<button id="pauseBtn">
+Pause
+</button>
+
+<button id="resetBtn">
+Reset
+</button>
+
+</div>
+<p id="sessionMessage"></p>
+
+<div class="quote-box">
+
+<p id="quote">
+
+"Small progress every day leads to big results."
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/timer.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <header class="navbar"> 
+    <h1>Student Study Planner</h1> <nav>
+         <a href="index.html" class="active">Home</a>
+          <a href="planner.html">Planner</a> 
+          <a href="progress.html">Progress</a>
+           <a href="timer.html">Timer</a> 
+        </nav> </header>
+         <main class="main">
+            <section class="cards"> 
+                <div class="card">
+    <h3>Total Tasks</h3>
+    <p id="homeTotalTasks">0</p>
+</div>
+
+<div class="card">
+    <h3>Completed</h3>
+    <p id="homeCompletedTasks">0</p>
+</div>
+
+<div class="card">
+    <h3>Pending</h3>
+    <p id="homePendingTasks">0</p>
+</div>
+
+<div class="card">
+    <h3>Today's Due</h3>
+    <p id="homeTodayTasks">0</p>
+</div> 
+            </section> 
+            <section class="welcome"> <div class="welcome-text"> <h2>Welcome Back! 👋</h2> <p> Ready to continue your learning journey? Stay organized, stay focused, and achieve your goals. </p> <a href="planner.html" class="btn">Go to Planner</a>
+         </div> 
+           
+            <div class="welcome-image">
+   <img src="images/studying.svg.svg" alt="Student Studying">
+</div> 
+
+</section>
+<section class="today-tasks">
+
+    <div class="tasks-header">
+        <h2>Today's Tasks</h2>
+        <a href="planner.html">View All →</a>
+    </div>
+
+    <div class="task-box" id="todayTaskBox">
+        
+    </div>
+
+</section>
+ </main>
+ <script src="js/home.js"></script>
+</body>
+</html>
