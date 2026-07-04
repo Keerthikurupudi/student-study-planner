@@ -6,11 +6,14 @@
 }
 
 body{
-
+   background:linear-gradient(
+    135deg,
+    #24113f,
+    #3d246c,
+    #5b3f96
+    );
     min-height:100vh;
-    background-image: url("https://i.pinimg.com/736x/80/86/01/808601ee1f28c2d2003b81b4b3c35f83.jpg");
     
-    background-size: cover;
 }
 
 .overlay{

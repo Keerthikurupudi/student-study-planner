@@ -6,8 +6,13 @@ const homeTodayTasks = document.getElementById("homeTodayTasks");
 
 const tasks = JSON.parse(localStorage.getItem("studyTasks")) || [];
 
-const today = new Date().toISOString().split("T")[0];
+const currentDate = new Date();
 
+const year = currentDate.getFullYear();
+const month = String(currentDate.getMonth() + 1).padStart(2, "0");
+const day = String(currentDate.getDate()).padStart(2, "0");
+
+const today = `${year}-${month}-${day}`;
 const todaysTasks = tasks.filter(function(task) {
 
     return task.dueDate === today && !task.completed;
@@ -17,7 +22,7 @@ const todaysTasks = tasks.filter(function(task) {
 if (todaysTasks.length === 0) {
 
     todayTaskBox.innerHTML = `
-        <p>No tasks for today 🌸</p>
+        <p>No tasks for today..</p>
     `;
 
 } else {
